@@ -1,14 +1,28 @@
-Project name
-Add the name of your project.
-Table of contents
-List the sections in your wiki page.
-Description
-Provide a detailed description of your project.
-Installation
-Explain how to install or set up your project.
-Usage
-Describe how to use your project.
-Contributing
-Explain how others can contribute to your project.
-Credits
-Acknowledge contributors or resources used in your project.
+# reilyjermaine wiki
+
+**Project Name**
+ [rielyjermaine.github.io](https://rielyjermaine.github.io/) 
+
+**Table of Contents** 
+*   License
+*   Readme
+*   file1 to file5
+
+**Description**
+  (My very first assignment and now ive added a wiki)
+
+**Installation**
+    (visit )  [rielyjermaine.github.io](https://rielyjermaine.github.io/) 
+
+**Usage** 
+    (feel free to reach out via email )<a href="mailto:jermaineduffus@triosstudent.com">Send Email</a>
+
+
+**Contributing** 
+    (anyone can contribute)
+
+**Credits** (for more information) [rielyjermaine.github.io](https://rielyjermaine.github.io/)
+
+**License** (Mt license) [Mt license](https://en.wikipedia.org/wiki/MIT_License)
+
+ 
