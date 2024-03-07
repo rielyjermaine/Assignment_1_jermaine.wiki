@@ -6,7 +6,9 @@
 **Table of Contents** 
 *   License
 *   Readme
-*   file1 to file5
+*   file1
+*   file2
+*   file3
 
 **Description**
   (My very first assignment and now ive added a wiki)
